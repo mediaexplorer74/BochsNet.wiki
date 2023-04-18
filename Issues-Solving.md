@@ -1,9 +1,8 @@
 # Issues Solving
 
-BochsNet
-Bochs.Net
+## Main goal / general task for Bochs.Net
 
-This is a C# version of the famous Bochs IA-32 (x86) PC emulator written in C++. We trying to rewrite the original C++ code using C# in a readable intuitive way. This is the only managed C# emulator for x86 CPUs.
+This is a C# version of the famous Bochs IA-32 (x86) PC emulator written in C++. We trying to rewrite the original C++ code using C# in a readable intuitive way. This is the only managed C# emulator for x86 CPUs. The main goal/task is to do this old new thing. :)
 
 For creating new Issues please use ["Issues"](https://github.com/mediaexplorer74/BochsNet/issues) page.
 
